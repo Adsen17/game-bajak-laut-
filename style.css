@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+  font-family: 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+/* Container utama */
+.game-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Frame layar game */
+.screen-frame {
+  position: relative;
+  border: 6px solid #ffffff20;
+  border-radius: 16px;
+  padding: 10px;
+  background: #000;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+}
+
+/* Canvas */
+canvas {
+  display: block;
+  image-rendering: pixelated;
+  border-radius: 10px;
+  background: #5ec9f5; /* langit */
+}
+
+/* HUD (UI atas) */
+.hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.hud-card {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 6px 12px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 70px;
+}
+
+.hud-card .label {
+  font-size: 10px;
+  opacity: 0.7;
+  display: block;
+}
+
+.hud-card strong {
+  font-size: 16px;
+}
+
+/* Pesan tengah */
+.message {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.7);
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-size: 12px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Info kontrol */
+.controls {
+  display: flex;
+  gap: 20px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.controls b {
+  color: #ffd54f;
+}

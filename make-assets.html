@@ -1,0 +1,16 @@
+<canvas id="c" width="64" height="64"></canvas>
+<script>
+const ctx = c.getContext("2d");
+
+// player
+ctx.fillStyle = "#ffcc99";
+ctx.fillRect(16, 10, 32, 30);
+ctx.fillStyle = "#ff0000";
+ctx.fillRect(16, 0, 32, 12);
+
+// download
+const a = document.createElement("a");
+a.download = "player.png";
+a.href = c.toDataURL();
+a.click();
+</script>
